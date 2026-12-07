@@ -395,7 +395,7 @@ PAGES["news.htm"] = head("news.htm", "News | Triratna Buddhist Community Ontario
       <li><span class="timeline__year">5.00pm</span><p>End.</p></li>
     </ol>
     <dl class="facts">
-      <div><dt>Goderich</dt><dd>Events to be held at Paula Harris&rsquo;s house: 124 Brimicombe Crescent, Goderich, N7A 4M2</dd></div>
+      <div><dt>Goderich</dt><dd>Events held at a member&rsquo;s home in Goderich; contact us for details.</dd></div>
       <div><dt>Guelph</dt><dd>Events to be held at Living Yoga &amp; Health, 105 Wyndham St N, Guelph, ON N1H</dd></div>
       <div><dt>Cost</dt><dd>No charge for the Events. Donations most welcome.</dd></div>
     </dl>
@@ -528,6 +528,16 @@ PAGES["404.html"] = head("404.html", "Page not found | Triratna Buddhist Communi
 """ + foot()
 
 # ---------------------------------------------------------------- write
+def relativize(body):
+    """Make internal links relative so the site works at a subpath (GitHub Pages
+    project URL) and at the root of triratnaontario.org. All pages sit in the
+    site root, so stripping the leading slash is enough."""
+    body = body.replace('href="/"', 'href="index.html"')
+    body = re.sub(r'\b(href|src)="/(?!/)', r'\1="', body)
+    body = re.sub(r'(srcset="|, )/assets/', r'\1assets/', body)
+    body = body.replace('url=/', 'url=')
+    return body
+
 def main():
     # emblem cropped from the original banner
     ban = Image.open(os.path.join(ORIG, "pics/topbanner.jpg")).convert("RGB").crop((22, 2, 134, 130))
@@ -551,9 +561,10 @@ def main():
                 shutil.copy(os.path.join(ORIG, d, f), os.path.join(OUT, d, f))
     css = "".join(open(os.path.join(SRC, f)).read() for f in ("site-head.css", "tokens.css", "base.css", "site.css"))
     css = re.sub(r'@import url\("\./(tokens|base)\.css"\);\n', "", css)
+    css = css.replace('url("/assets/', 'url("')  # the stylesheet lives in assets/
     open(os.path.join(OUT, "assets", "site.css"), "w").write(css)
     for name, body in PAGES.items():
-        open(os.path.join(OUT, name), "w", encoding="utf-8").write(body)
+        open(os.path.join(OUT, name), "w", encoding="utf-8").write(relativize(body))
     open(os.path.join(OUT, "CNAME"), "w").write("triratnaontario.org\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")

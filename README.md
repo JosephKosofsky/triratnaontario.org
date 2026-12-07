@@ -49,10 +49,10 @@ For small text fixes you can also edit the HTML in `site/` directly, but the nex
 
 ## Deploying
 
-Nothing has been deployed and GitHub Pages is not turned on.
+- **GitHub Pages (live now):** the `gh-pages` branch holds a copy of `site/` and Pages serves it at https://josephkosofsky.github.io/triratnaontario.org/ until the custom domain is set. To publish changes, rebuild, then copy `site/` to the root of `gh-pages` and push (or switch to a Pages workflow that uploads `site/`). Internal links are relative, so the same files work at that subpath and at the root of triratnaontario.org; canonical and Open Graph URLs already point at https://triratnaontario.org/.
 
 - **Netlify:** connect this repo; `netlify.toml` publishes `site/`. Add the custom domain triratnaontario.org in Netlify. `_redirects` maps old image URLs.
-- **GitHub Pages:** Pages can only publish from the repo root or `/docs`, so either move the contents of `site/` to `/docs` and choose "Deploy from a branch: main /docs", or add a Pages workflow that uploads `site/`. `site/CNAME` already contains triratnaontario.org.
+- **Custom domain on GitHub Pages:** add triratnaontario.org under Settings > Pages > Custom domain (with a workflow deploy the `site/CNAME` file alone does not set it).
 - **DNS:** point triratnaontario.org at the host (for GitHub Pages: A records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and a `www` CNAME to `<user>.github.io`), then enable HTTPS.
 - **Old domain:** have triratnabuddhistcommunityontario.com redirect (301) to https://triratnaontario.org, keeping the path. The page file names are unchanged, so every old page URL works on the new domain.
 
