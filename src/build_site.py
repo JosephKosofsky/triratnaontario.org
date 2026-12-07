@@ -139,6 +139,15 @@ def contact_band(text="To register for events or to contact Harshaprabha, email"
 </section>"""
 
 # ---------------------------------------------------------------- content
+EVENTS_2026 = [
+    dict(place="Toronto", date="Saturday 31 October 2026",
+         title="Open day: come and find out about Buddhism",
+         time="Morning session 11.30am to 1.30pm. Afternoon session 3.00pm to 5.00pm.",
+         what="Each session: introduction to meditation, comfort break, introduction to an aspect of Buddhism.",
+         venue="Carrot Common, Room 212, 348 Danforth Avenue, Toronto, M4K 1N2",
+         cost="Suggested donation $20.00 per session",
+         pdf="docs/open-day-toronto-oct2026.pdf", group="Toronto Triratna Buddhist Group"),
+]
 EVENTS_2025 = [
     dict(place="Goderich", date="Saturday 25 and Sunday 26 October 2025",
          time="Saturday and Sunday afternoons. Each day the door opens at 1.30pm; start at 1.45pm, end at 5pm.",
@@ -193,8 +202,10 @@ def ev_rows(evs):
   <h3 class="event__place">{e['place']}</h3>
   <div class="event__body">
     <p class="event__date">{e['date']}</p>
+    {f"<p>{e['title']}</p>" if e.get('title') else ""}
     <dl class="facts">
       <div><dt>When</dt><dd>{e['time']}</dd></div>
+      {f"<div><dt>What</dt><dd>{e['what']}</dd></div>" if e.get('what') else ""}
       <div><dt>Where</dt><dd>{e['venue']}</dd></div>
       <div><dt>Cost</dt><dd>{e['cost']}</dd></div>
     </dl>
@@ -236,9 +247,9 @@ PAGES["index.html"] = head("index.html", "Triratna Buddhist Community Ontario | 
 <section class="section container" aria-labelledby="recent-h">
   <div class="section__head">
     <h2 id="recent-h">Most recent events</h2>
-    <p>Autumn 2025: Steer to the Deep. Meditate, explore and discuss: mind reactive and creative, and spiritual friendship.</p>
+    <p>Autumn 2026: an open day in Toronto with the Toronto Triratna Buddhist Group. Autumn 2025: Steer to the Deep, in Goderich and Toronto.</p>
   </div>
-  <div class="events">{ev_rows(EVENTS_2025)}</div>
+  <div class="events">{ev_rows(EVENTS_2026 + EVENTS_2025)}</div>
   <p class="more"><a href="/events.htm">All events and photos</a></p>
 </section>
 
@@ -252,7 +263,7 @@ PAGES["index.html"] = head("index.html", "Triratna Buddhist Community Ontario | 
 <section class="section container" aria-labelledby="places-h">
   <h2 id="places-h">Where events have been held</h2>
   <ul class="index">
-    <li><span class="index__name">Toronto</span><span class="index__note">Inner Arts Collective, Danforth Avenue (2023, 2025); Transense Healing Arts, Bloor Street West (2022)</span></li>
+    <li><span class="index__name">Toronto</span><span class="index__note">Carrot Common, Danforth Avenue (2026); Inner Arts Collective, Danforth Avenue (2023, 2025); Transense Healing Arts, Bloor Street West (2022)</span></li>
     <li><span class="index__name">Goderich</span><span class="index__note">MacKay Centre for Seniors, Nelson Street East; near Lake Huron</span></li>
     <li><span class="index__name">Guelph</span><span class="index__note">Woolwich Street (2004-05); arrive YOGA, formerly Living Yoga; The 9th Vibration</span></li>
     <li><span class="index__name">Belgrave</span><span class="index__note">The Metta Studio, Renewal Retreat</span></li>
@@ -265,7 +276,7 @@ PAGES["index.html"] = head("index.html", "Triratna Buddhist Community Ontario | 
   <dl class="qa">
     <div><dt>Who are the events for?</dt><dd>Newcomers and experienced Buddhists are welcome.</dd></div>
     <div><dt>What happens on a day event?</dt><dd>Introductions to the mindfulness of breathing and the metta bhavana meditations, the practice of both meditations, and a presentation on a key aspect of Buddhism followed by discussion.</dd></div>
-    <div><dt>What does it cost?</dt><dd>The 2022 events were free. The autumn 2025 events asked for a suggested donation, with a concession rate.</dd></div>
+    <div><dt>What does it cost?</dt><dd>The 2022 events were free. The autumn 2025 events asked for a suggested donation, with a concession rate. The October 2026 open day asked for a suggested donation of $20 per session.</dd></div>
     <div><dt>How do I register?</dt><dd>Email Harshaprabha at <a href="{MAILTO}">{EMAIL_TXT}</a></dd></div>
   </dl>
 </section>
@@ -287,6 +298,14 @@ PAGES["events.htm"] = head("events.htm", "Events | Triratna Buddhist Community O
 <section class="page-head container">
   <h1>Events</h1>
   <p class="lead">Harshaprabha visits Ontario twice a year. On each visit he gives time for introducing people to Buddhism and Meditation as introduced at Centres of the Triratna Buddhist Community worldwide. This could take the forms of half day or day events and weekend retreats.</p>
+</section>
+
+<section class="section container" aria-labelledby="a26">
+  <div class="section__head">
+    <h2 id="a26">Events autumn 2026</h2>
+    <p>Toronto Triratna Buddhist Group open day: come and find out about Buddhism.</p>
+  </div>
+  <div class="events">{ev_rows(EVENTS_2026)}</div>
 </section>
 
 <section class="section container" aria-labelledby="a25">
@@ -554,6 +573,10 @@ def main():
                  ("newsreader-400.woff2", "cY9VfjOCX1hbuyalUrK49dLafXjalZCsZBsgBgbNJYQ.woff2")]:
         shutil.copy(os.path.join(SRC, "fonts", b), os.path.join(OUT, "assets", "fonts", a))
     # posters (kept at their original paths)
+    # posters added after the original site (e.g. the 2026 open day flyer)
+    for f in os.listdir(os.path.join(SRC, "docs")):
+        os.makedirs(os.path.join(OUT, "docs"), exist_ok=True)
+        shutil.copy(os.path.join(SRC, "docs", f), os.path.join(OUT, "docs", f))
     for d in ("docs", "pics"):
         for f in os.listdir(os.path.join(ORIG, d)):
             if f.endswith(".pdf"):
