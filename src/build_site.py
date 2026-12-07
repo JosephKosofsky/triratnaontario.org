@@ -142,48 +142,48 @@ def contact_band(text="To register for events or to contact Harshaprabha, email"
 EVENTS_2025 = [
     dict(place="Goderich", date="Saturday 25 and Sunday 26 October 2025",
          time="Saturday and Sunday afternoons. Each day the door opens at 1.30pm; start at 1.45pm, end at 5pm.",
-         venue="MacKay Centre for Seniors, Goderich",
+         venue="MacKay Centre for Seniors, 10 Nelson St. East, Goderich, N7A 1R6",
          cost="Suggested donation $30.00, concession donation $25.00",
          pdf="docs/buddhism-meditation-goderich-nov2025.pdf", group="Goderich Triratna Buddhist Group"),
     dict(place="Toronto", date="Saturday 1 November 2025",
          time="Door opens at 10.30am. Start at 11am, end at 5.30pm.",
-         venue="Inner Arts Collective, Toronto",
+         venue="Inner Arts Collective, 257 Danforth Avenue, Toronto, M4K 1N2",
          cost="Suggested donation $50.00, concession donation $40.00",
          pdf="docs/buddhism-meditation-day-toronto-nov2025.pdf", group="Toronto Triratna Buddhist Group"),
 ]
 EVENTS_2022 = [
     ("Guelph", "Saturday 21 May 2022", "Buddhism and meditation, from 2pm till 4.30pm",
-     'The 9th Vibration, Guelph', "docs/buddhism-meditation-guelph.pdf",
+     'The 9th Vibration, 497 Woolwich Street, Unit 6, Guelph, N1H 3X9', "docs/buddhism-meditation-guelph.pdf",
      "An introduction to meditation and the practice of it, a tea break, then a presentation on a key aspect of Buddhism with an opportunity to discuss the topics covered."),
     ("Belgrave", "Wednesday 25 May 2022", "A day retreat, from 11am till 5pm",
-     "The Metta Studio, Renewal Retreat, Belgrave", "docs/metta-studio-day-retreat-belgrave.pdf",
+     "The Metta Studio, Renewal Retreat, 8515 Marnoch Line, Belgrave, N0G 1E0", "docs/metta-studio-day-retreat-belgrave.pdf",
      "Introductions to the mindfulness of breathing and the metta bhavana meditations, the practice of both meditations, chanting, readings, discussion and periods of silence. Please bring vegan and / or vegetarian food to share for lunch."),
     ("Goderich", "Saturday 28 May 2022", "Buddhism and meditation day, from 11am till 5.30pm",
-     "The MacKay Centre for Seniors, Goderich", "docs/buddhism-meditation-goderich.pdf",
+     "The MacKay Centre for Seniors, 10 Nelson Street East, Goderich, N7A 1R6", "docs/buddhism-meditation-goderich.pdf",
      "Introductions to the mindfulness of breathing and the metta bhavana meditations, the practice of both meditations, a presentation on a key aspect of Buddhism followed by discussion. An hour&rsquo;s break for lunch at nearby cafes."),
     ("Toronto", "Sunday 5 June 2022", "Buddhism and meditation day, from 11am till 5.30pm",
-     "Transense Healing Arts Holistic Centre, Toronto", "docs/buddhism-meditation-day-toronto.pdf",
+     "Transense Healing Arts Holistic Centre, Suite 610, 344 Bloor Street West, Toronto, M5S 3A7", "docs/buddhism-meditation-day-toronto.pdf",
      "Introductions to the mindfulness of breathing and the metta bhavana meditations, the practice of both meditations, a presentation on a key aspect of Buddhism followed by discussion. An hour&rsquo;s break for lunch at nearby cafes / restaurants."),
 ]
 
 NEWS_PHOTOS = [
-    ("2005-friends.jpg", "Three Friends who supported and regularly attended events in the basement room in Guelph. From 2004-05."),
+    ("2005-friends.jpg", "Three Friends who supported and regularly attended events in the basement room on Woolwich Street, Guelph. From 2004-05."),
     ("april-2014-guelph-day-event.jpg", "Three Friends with Harshaprabha at a day event at arrive YOGA, Guelph. April 2014"),
     ("day-retreat-guelph--feb-08.jpg", "A day event held at Living Yoga (now arrive YOGA). Friends old and new attended. (2015)"),
     ("friends-april-2012.jpg", "Sue, Kerry and Harshaprabha at a day event at arrive YOGA, April 2012."),
     ("goderich-day-event-april-2013.jpg", "27 &amp; 28 April 2013. Friends at the McKay Centre for Seniors, Goderich."),
-    ("guelph-day-event-2006-friends.jpg", "Three Friends at the first ever event on returning a year after leaving Guelph; a weekend event at a co-operative community centre in Guelph. About twelve people attended the 2 day event, new and old Friends. (2006)"),
+    ("guelph-day-event-2006-friends.jpg", "Three Friends at the first ever event on returning a year after leaving Guelph; a weekend event at the community centre, Cole Road Co-operative Community. About twelve people attended the 2 day event, new and old Friends. (2006)"),
     ("june-07-day-event.jpg", "A day event where friends from Guelph and Toronto attended. The couple from Toronto originally came from Mexico. (June 2007)"),
     ("nov-08-weekend-retreat.jpg", "The first weekend retreat held at Glen Tara Retreat Centre, Halton region, November 2008. The retreat was well attended by Friends from Goderich, Guelph, Toronto and Chris, a Mitra from Colchester, Essex, UK"),
     ("sept-2010-weekend-retreat.jpg", "September 2012. Friends who attended a weekend retreat at Ashfield-Colborne-Wawanosh near Lake Huron. All were from Huron County, Guelph and Toronto."),
     ("sept-2012-weekend-retreat.jpg", "A weekend retreat held at Renewal Retreat, Belgrave. Nagarakshita from the UK supported the retreat which had friends from Huron County and Toronto enjoying a spacious weekend retreat not far from Goderich. (September 2012)"),
     ("shrine-april-12-guelph-day-event.jpg", "The Buddha image that is used at TBCO events in Ontario. Bought in Guelph during Harshaprabha&rsquo;s stay in 2004 - 05. The photo below it is of Sangharakshita the founder of the Triratna Buddhist Community and Order. (April 2012)"),
-    ("the-shrine-2004-05.jpg", "The shrine in the basement room in Guelph. It was made up and taken apart for every event. (2004-05)"),
+    ("the-shrine-2004-05.jpg", "The shrine in the basement room on Woolwich Street, Guelph. It was made up and taken apart for every event. (2004-05)"),
     ("wasaga-beach-day-event-2005.jpg", "An event set up by my good friend Sue Rochford at her and her husband&rsquo;s home. Both meditation and Buddhism was introduced. (2005)"),
     ("weekend-event-goderich-april-2014.jpg", "A weekend retreat 5 &amp; 6 April 2014 at the McKay Centre for Seniors, Goderich led by Vimalasara and Harshaprabha with Friends visiting from Vancouver, Toronto, Goderich and Huron County."),
     ("weekend-event-goderich-oct-2014.jpg", "A weekend event in Goderich with friends from Toronto, Sudbury and Goderich. Held at a local B&amp;B. (October 2014)"),
     ("weekend-event-sudbury-6-june-2015.jpg", "Friends from Toronto and Sudbury on a weekend event at Finlandia Village, Sudbury. (June 2015)"),
-    ("weekly-newcomers-event-guelph-2004-05.jpg", "The building in the centre where a weekly Newcomers event was held in the basement room. Guelph 2004-05"),
+    ("weekly-newcomers-event-guelph-2004-05.jpg", "The building in the centre where a weekly Newcomers event was held in the basement room. Guelph 2004-05 - Woolwich Street, Guelph"),
 ]
 
 def ev_rows(evs):
@@ -252,9 +252,9 @@ PAGES["index.html"] = head("index.html", "Triratna Buddhist Community Ontario | 
 <section class="section container" aria-labelledby="places-h">
   <h2 id="places-h">Where events have been held</h2>
   <ul class="index">
-    <li><span class="index__name">Toronto</span><span class="index__note">Inner Arts Collective (2023, 2025); Transense Healing Arts (2022)</span></li>
-    <li><span class="index__name">Goderich</span><span class="index__note">MacKay Centre for Seniors; near Lake Huron</span></li>
-    <li><span class="index__name">Guelph</span><span class="index__note">A basement room (2004-05); arrive YOGA, formerly Living Yoga; The 9th Vibration</span></li>
+    <li><span class="index__name">Toronto</span><span class="index__note">Inner Arts Collective, Danforth Avenue (2023, 2025); Transense Healing Arts, Bloor Street West (2022)</span></li>
+    <li><span class="index__name">Goderich</span><span class="index__note">MacKay Centre for Seniors, Nelson Street East; near Lake Huron</span></li>
+    <li><span class="index__name">Guelph</span><span class="index__note">Woolwich Street (2004-05); arrive YOGA, formerly Living Yoga; The 9th Vibration</span></li>
     <li><span class="index__name">Belgrave</span><span class="index__note">The Metta Studio, Renewal Retreat</span></li>
     <li><span class="index__name">Sudbury</span><span class="index__note">Finlandia Village (2015)</span></li>
   </ul>
@@ -300,7 +300,7 @@ PAGES["events.htm"] = head("events.htm", "Events | Triratna Buddhist Community O
 <section class="section container" aria-labelledby="t23">
   <div class="section__head">
     <h2 id="t23">Triratna Toronto, 21 October 2023</h2>
-    <p>A day of Buddhism &amp; Meditation at The Inner Arts Collective, Toronto.</p>
+    <p>A day of Buddhism &amp; Meditation at The Inner Arts Collective, Danforth Avenue.</p>
   </div>
   <div class="prose">
     <p>Harshaprabha led the day at the IAC. The theme was A Path to Enlightenment.</p>
@@ -396,7 +396,7 @@ PAGES["news.htm"] = head("news.htm", "News | Triratna Buddhist Community Ontario
     </ol>
     <dl class="facts">
       <div><dt>Goderich</dt><dd>Events held at a member&rsquo;s home in Goderich; contact us for details.</dd></div>
-      <div><dt>Guelph</dt><dd>Events to be held at Living Yoga &amp; Health, Guelph</dd></div>
+      <div><dt>Guelph</dt><dd>Events to be held at Living Yoga &amp; Health, 105 Wyndham St N, Guelph, ON N1H</dd></div>
       <div><dt>Cost</dt><dd>No charge for the Events. Donations most welcome.</dd></div>
     </dl>
   </div>
