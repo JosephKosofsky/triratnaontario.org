@@ -79,4 +79,4 @@ Checks at handover (local): Lighthouse 98-100 performance, 100 accessibility, 96
 
 ## Binary files
 
-See `BINARY-FILES.md`: this repository was created with a text-only upload tool, so images, fonts and PDFs are listed there and still need to be added with a normal `git push`.
+All images, fonts and PDFs are committed: `site/` is complete and can be published as-is. `src/fonts/` and `src/yt/` hold the font files and video thumbnails the generator copies in.
